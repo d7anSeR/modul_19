@@ -1,0 +1,13 @@
+package com.kuspanova.hard_part;
+
+import org.junit.jupiter.api.Test;
+import org.springframework.boot.test.context.SpringBootTest;
+
+@SpringBootTest
+class HardPartApplicationTests {
+
+	@Test
+	void contextLoads() {
+	}
+
+}
