@@ -1,13 +1,11 @@
-package com.kuspanova.hard_part.dto;
+package com.kuspanova.hard_part;
 
-import org.springframework.web.bind.annotation.RequestBody;
-
-public class Employee {
-    public Employee(String name, String surname) {
+public class EmployeeEntity {
+    public EmployeeEntity(String name, String surname) {
         this.name = name;
         this.surname = surname;
     }
-    public Employee() {}
+    public EmployeeEntity() {}
 
     private String name;
     private String surname;
